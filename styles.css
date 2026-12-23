@@ -40,3 +40,4 @@ section.wrap{padding-top:34px}h2{font-size:26px;margin-bottom:18px}
 .specs{margin-top:40px}.specs table{width:100%;max-width:720px;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden}.specs th,.specs td{padding:11px 16px;text-align:left;border-bottom:1px solid #eceff4;font-size:15px}.specs th{width:40%;color:#667;font-weight:600;background:#fafbfd}
 .pdp .prods{margin-top:40px}.card h3 a:hover{color:#1f4fb4}
 @media(max-width:900px){.pgrid{grid-template-columns:1fr}}
+.viewer3d{margin-top:40px}.viewer3d miro-splat{display:block;max-width:960px}
