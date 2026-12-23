@@ -1,0 +1,29 @@
+*{box-sizing:border-box;margin:0}body{font-family:Segoe UI,Arial,sans-serif;color:#1d2330;background:#f3f5f9;line-height:1.4}
+a{color:inherit;text-decoration:none}.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.topbar{background:#13264f;color:#fff;font-size:13px}.topbar .wrap{display:flex;gap:28px;padding:8px 20px;justify-content:center}
+.head{background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.08);position:sticky;top:0;z-index:5}
+.headrow{display:flex;align-items:center;gap:28px;padding:14px 20px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:26px;color:#1f4fb4;letter-spacing:-.5px}
+.logomark{background:#1f4fb4;color:#fff;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-size:22px}
+.search{flex:1;display:flex}.search input{flex:1;border:2px solid #1f4fb4;border-right:0;padding:11px 16px;font-size:15px;border-radius:6px 0 0 6px;outline:0}
+.search button{background:#1f4fb4;color:#fff;border:0;padding:0 24px;font-size:15px;cursor:pointer;border-radius:0 6px 6px 0}
+.icons{display:flex;gap:20px;font-size:14px;font-weight:600}.cart b{background:#f08a00;color:#fff;border-radius:10px;padding:1px 7px;font-size:12px}
+.nav{background:#1f4fb4}.nav .wrap{display:flex;gap:4px;overflow-x:auto}.nav a{color:#fff;padding:13px 16px;font-size:15px;font-weight:600;white-space:nowrap}.nav a:hover{background:rgba(0,0,0,.18)}
+.hero{background:#dbe7fb}.herogrid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;min-height:380px}
+.herotext small{color:#f08a00;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+.herotext h1{font-size:46px;line-height:1.1;margin:10px 0 14px;color:#13264f}.herotext p{font-size:18px;color:#13264f;opacity:.85;margin-bottom:24px;max-width:480px}
+.btn{display:inline-block;background:#f08a00;color:#fff;padding:14px 30px;border-radius:6px;font-weight:700}
+.heroart svg{width:100%;border-radius:10px;display:block}
+section.wrap{padding-top:34px}h2{font-size:26px;margin-bottom:18px}
+.catgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}.cat{background:#fff;border-radius:10px;overflow:hidden;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.07)}
+.cat svg{width:100%;display:block}.cat span{display:block;padding:10px;font-weight:700;font-size:14px}.cat:hover{box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.sechead{display:flex;justify-content:space-between;align-items:baseline}.sechead a{color:#1f4fb4;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{background:#fff;border-radius:10px;overflow:hidden;position:relative;box-shadow:0 1px 4px rgba(0,0,0,.07);display:flex;flex-direction:column}
+.card svg{width:100%;display:block}.cb{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}.cb h3{font-size:15px;font-weight:600;min-height:40px}
+.price b{font-size:22px;color:#1f4fb4}.price s{color:#8a93a3;margin-left:10px;font-size:14px}
+.cb button{margin-top:auto;background:#fff;color:#1f4fb4;border:2px solid #1f4fb4;border-radius:6px;padding:9px;font-weight:700;cursor:pointer}.cb button:hover{background:#1f4fb4;color:#fff}
+.badge{position:absolute;top:10px;left:10px;background:#f08a00;color:#fff;font-style:normal;font-size:12px;font-weight:800;padding:4px 9px;border-radius:6px}
+.promo{background:#fff;margin-top:44px;padding:30px 0}.promogrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.promogrid h4{color:#1f4fb4;margin-bottom:4px}.promogrid p{font-size:14px;color:#556}
+.foot{background:#13264f;color:#cfd6e0;margin-top:0;padding-top:34px;font-size:14px}.footgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.foot h5{color:#fff;font-size:15px;margin-bottom:10px}.foot a{display:block;padding:3px 0}.foot a:hover{color:#fff}.copy{padding:24px 20px;margin-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:13px}
+@media(max-width:900px){.catgrid{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.herogrid{grid-template-columns:1fr}.promogrid,.footgrid{grid-template-columns:repeat(2,1fr)}.headrow{flex-wrap:wrap}.herotext h1{font-size:34px}}
